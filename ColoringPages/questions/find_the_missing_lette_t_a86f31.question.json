@@ -1,0 +1,32 @@
+{
+  "format": "colorpop-questions",
+  "schemaVersion": 2,
+  "questions": {
+    "Find the missing letter!": [
+      {
+        "id": "find_the_missing_lette_t_a86f31",
+        "version": 1,
+        "prompt": "Find the missing letter!",
+        "clueItems": [
+          "⭐",
+          "S",
+          "?",
+          "A",
+          "R"
+        ],
+        "isSentence": false,
+        "levels": [
+          "pre-k"
+        ],
+        "answers": {
+          "correct": "T",
+          "wrong": [
+            "O",
+            "D",
+            "C"
+          ]
+        }
+      }
+    ]
+  }
+}

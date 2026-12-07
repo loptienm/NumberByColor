@@ -1,0 +1,31 @@
+{
+  "format": "colorpop-questions",
+  "schemaVersion": 2,
+  "questions": {
+    "Translate to Spanish!": [
+      {
+        "id": "how_do_you_say_this_in_spanish",
+        "version": 1,
+        "prompt": "How do you say this in Spanish?",
+        "clueItems": [
+          "Name"
+        ],
+        "isSentence": false,
+        "levels": [
+          "pre-k"
+        ],
+        "topics": [
+          "spanish_basics"
+        ],
+        "answers": {
+          "correct": "Nombre",
+          "wrong": [
+            "Madre",
+            "Gato",
+            "Noviembre"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -5,25 +5,25 @@
     "Find the missing letter!": [
       {
         "id": "find_the_missing_letter",
-        "version": 2,
+        "version": 3,
         "prompt": "Find the missing letter!",
         "clueItems": [
           "⭐",
           "S",
           "T",
-          "A",
-          "?"
+          "?",
+          "R"
         ],
         "isSentence": false,
         "levels": [
           "pre-k"
         ],
         "answers": {
-          "correct": "R",
+          "correct": "A",
           "wrong": [
-            "F",
-            "P",
-            "D"
+            "O",
+            "I",
+            "E"
           ]
         }
       }

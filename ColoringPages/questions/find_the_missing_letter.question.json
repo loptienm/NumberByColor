@@ -1,24 +1,32 @@
 {
-  "format": "colorpop-question",
-  "schemaVersion": 1,
-  "id": "find_the_missing_letter",
-  "version": 1,
-  "prompt": "Find the missing letter!",
-  "correctAnswer": "S",
-  "isSentence": false,
-  "clueItems": [
-    "⭐",
-    "?",
-    "T",
-    "A",
-    "R"
-  ],
-  "wrongAnswers": [
-    "C",
-    "D",
-    "L"
-  ],
-  "levels": [
-    "pre-k"
-  ]
+  "format": "colorpop-questions",
+  "schemaVersion": 2,
+  "questions": {
+    "Find the missing letter!": [
+      {
+        "id": "find_the_missing_letter",
+        "version": 2,
+        "prompt": "Find the missing letter!",
+        "clueItems": [
+          "⭐",
+          "S",
+          "T",
+          "A",
+          "?"
+        ],
+        "isSentence": false,
+        "levels": [
+          "pre-k"
+        ],
+        "answers": {
+          "correct": "R",
+          "wrong": [
+            "F",
+            "P",
+            "D"
+          ]
+        }
+      }
+    ]
+  }
 }

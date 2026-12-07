@@ -1,0 +1,33 @@
+{
+  "format": "colorpop-questions",
+  "schemaVersion": 2,
+  "questions": {
+    "Find the missing number!": [
+      {
+        "id": "find_the_missing_number",
+        "version": 1,
+        "prompt": "Find the missing number!",
+        "clueItems": [
+          "2",
+          "4",
+          "6",
+          "?",
+          "10",
+          "12"
+        ],
+        "isSentence": false,
+        "levels": [
+          "pre-k"
+        ],
+        "answers": {
+          "correct": "8",
+          "wrong": [
+            "9",
+            "7",
+            "13"
+          ]
+        }
+      }
+    ]
+  }
+}
